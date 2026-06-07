@@ -1,0 +1,68 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:black;
+    color:white;
+    font-family:Arial, sans-serif;
+}
+
+header{
+    text-align:center;
+    padding:40px;
+}
+
+header h1{
+    font-size:50px;
+}
+
+header h3{
+    margin-top:10px;
+    font-size:25px;
+}
+
+.quote-section{
+    background:#f0f0f0;
+    color:black;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:40px;
+    flex-wrap:wrap;
+}
+
+.quote{
+    width:40%;
+    font-size:20px;
+}
+
+.image img{
+    width:350px;
+    border-radius:10px;
+}
+
+.bio{
+    width:70%;
+    margin:auto;
+    padding:50px 0;
+}
+
+.bio h1{
+    margin-bottom:20px;
+    font-size:40px;
+}
+
+.bio p{
+    margin-bottom:20px;
+    line-height:1.8;
+    font-size:18px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    border-top:1px solid gray;
+}
